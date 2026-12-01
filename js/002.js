@@ -26,6 +26,7 @@ let mayusculas = nombreCompleto.toUpperCase();
 let longitud = nombreCompleto.length;
 let apellido = nombreCompleto.slice(6);
 
-console.log(nombreCompleto);
+console.log("Original: ",nombreCompleto);
 console.log(mayusculas);
-console.log();
+console.log(longitud);
+console.log(apellido);
