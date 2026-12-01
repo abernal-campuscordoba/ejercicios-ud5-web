@@ -21,3 +21,11 @@
 
 // ===== TU CÓDIGO =====
 
+let nombreCompleto = "Ant J Ber Ala";
+let mayusculas = nombreCompleto.toUpperCase();
+let longitud = nombreCompleto.length;
+let apellido = nombreCompleto.slice(6);
+
+console.log(nombreCompleto);
+console.log(mayusculas);
+console.log();
