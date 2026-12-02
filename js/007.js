@@ -21,3 +21,10 @@
 
 // ===== TU CÓDIGO =====
 
+let ahora = new Date();
+let anio = ahora.getFullYear();
+let diaSemana = ahora.toLocaleDateString("es-ES", { weekday: "long" });
+
+console.log(anio);
+console.log(diaSemana);
+

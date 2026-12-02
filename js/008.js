@@ -31,3 +31,21 @@
 
 // ===== TU CÓDIGO =====
 
+let productos = [
+    { nombre: "Teclado", precio: 15, disponible: true },
+    { nombre: "Monitor", precio: 120, disponible: true },
+    { nombre: "Ratón", precio: 10, disponible: false },
+    { nombre: "Alfombrilla", precio: 8, disponible: true },
+    { nombre: "Webcam", precio: 20, disponible: true }
+];
+
+let filtrados = productos.filter(function (producto) {
+    return producto.disponible && producto.precio < 20;
+});
+
+let nombres = filtrados.map(function (producto) {
+    return producto.nombre;
+});
+
+console.log(JSON.stringify(nombres));
+

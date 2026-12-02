@@ -24,3 +24,14 @@
 
 // ===== TU CÓDIGO =====
 
+let numeros = [10, 20, 30, 40, 50];
+let suma = numeros.reduce(function (acumulado, numero) {
+    return acumulado + numero;
+}, 0);
+let producto = numeros.reduce(function (acumulado, numero) {
+    return acumulado * numero;
+}, 1);
+
+console.log(suma);
+console.log(producto);
+

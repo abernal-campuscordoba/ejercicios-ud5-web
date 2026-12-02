@@ -26,3 +26,15 @@
 
 // ===== TU CÓDIGO =====
 
+let numero = 3.14159;
+let redondeado = Math.round(numero);
+let haciaArriba = Math.ceil(numero);
+let haciaAbajo = Math.floor(numero);
+
+console.log(redondeado);
+console.log(haciaArriba);
+console.log(haciaAbajo);
+
+// round redondea al entero más cercano, ceil siempre sube al entero siguiente
+// y floor siempre baja al entero anterior.
+

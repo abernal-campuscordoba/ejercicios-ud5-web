@@ -20,3 +20,16 @@
 
 // ===== TU CÓDIGO =====
 
+let estudiante = {
+    nombre: "Laura García",
+    edad: 20,
+    carrera: "Desarrollo de Aplicaciones Web",
+    mostrarInfo: function () {
+        console.log(this.nombre, this.edad, this.carrera);
+    }
+};
+
+estudiante.mostrarInfo();
+estudiante.edad = 21;
+estudiante.mostrarInfo();
+

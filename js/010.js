@@ -23,3 +23,24 @@
 
 // ===== TU CÓDIGO =====
 
+let empresa = {
+    nombre: "Campus Córdoba",
+    ubicacion: {
+        pais: "España",
+        ciudad: "Córdoba"
+    },
+    empleados: [
+        { nombre: "Ana López", puesto: "Desarrolladora" },
+        { nombre: "Carlos Ruiz", puesto: "Diseñador" }
+    ]
+};
+
+console.log(empresa.ubicacion.ciudad);
+
+empresa.empleados.push({
+    nombre: "María Pérez",
+    puesto: "Administradora"
+});
+
+console.log(empresa.empleados);
+

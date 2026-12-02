@@ -26,3 +26,11 @@
 
 // ===== TU CÓDIGO =====
 
+let frutas = ["manzana", "plátano", "naranja"];
+
+frutas.push("fresa");
+frutas.shift();
+
+console.log(JSON.stringify(frutas));
+console.log(frutas.length);
+
