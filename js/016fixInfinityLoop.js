@@ -25,3 +25,12 @@
 
 // ===== TU CÓDIGO =====
 
+// La suma repetida de 0.2 puede no alcanzar exactamente 10 por la precisión
+// limitada de los números decimales en coma flotante; por eso i != 10 puede
+// permanecer siempre verdadero.
+let valores = [];
+
+for (let i = 0; i <= 50; i++) {
+    valores.push(i / 5);
+}
+
