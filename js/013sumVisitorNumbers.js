@@ -18,3 +18,12 @@
 
 // ===== TU CÓDIGO =====
 
+function sumVisitorNumbers() {
+    let primerNumero = Number(prompt("Introduce el primer número"));
+    let segundoNumero = Number(prompt("Introduce el segundo número"));
+
+    alert(primerNumero + segundoNumero);
+}
+
+sumVisitorNumbers();
+

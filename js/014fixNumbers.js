@@ -28,3 +28,12 @@
 
 // ===== TU CÓDIGO =====
 
+function redondear(numero) {
+    return Math.round((numero + Number.EPSILON) * 10) / 10;
+}
+
+// 6.35 no está representado exactamente en binario y toFixed trabaja directamente
+// con esa representación. Añadir EPSILON y redondear la cantidad desplazada
+// permite aplicar el redondeo decimal esperado.
+alert(redondear(6.35));
+

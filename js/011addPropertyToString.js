@@ -23,3 +23,10 @@
 
 // ===== TU CÓDIGO =====
 
+let str = "Peter";
+str.test = 5;
+alert(str.test);
+
+// En JavaScript, los strings son valores primitivos y no permiten almacenar
+// propiedades propias. Por tanto, str.test es undefined.
+

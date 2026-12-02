@@ -22,3 +22,21 @@
 
 // ===== TU CÓDIGO =====
 
+function readNumber() {
+    while (true) {
+        let entrada = prompt("Introduce un número");
+
+        if (entrada === null || entrada.trim() === "") {
+            return null;
+        }
+
+        let numero = Number(entrada);
+
+        if (Number.isFinite(numero)) {
+            return numero;
+        }
+    }
+}
+
+alert(readNumber());
+

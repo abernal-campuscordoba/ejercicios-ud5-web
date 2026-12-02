@@ -20,3 +20,8 @@
 
 // ===== TU CÓDIGO =====
 
+alert(9999999999999999);
+
+// El número supera con seguridad el rango entero exacto de IEEE-754.
+// JavaScript aproxima el valor y lo muestra como 10000000000000000.
+
